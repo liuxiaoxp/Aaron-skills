@@ -40,7 +40,18 @@ cp -r aaron-skills/skills/realistic-landscape-video ~/.claude/skills/
 - character-continuity：原作者 Maurice Holda，MIT 许可，原文收录（见该目录 LICENSE），作者在自己产线使用并推荐。
 - video-prompt-craft：六段式思想借鉴 LuoJiangYong/muse-video-skill，字段与纪律为作者实测重写。
 - active-learning：触发点概念来自 @HoneyBiu《让 Muse 学会主动性学习》，执行版为作者重写。
+- find-skills：上游 Vercel vercel-labs/skills（MIT），作者改造版——去掉自动安装，改为人工审查后手动安装。
+- frontend-design：Apache-2.0 许可收录，见该目录 LICENSE.txt。
+- every-frame-is-code：上游 kiselas/every-frame-is-code（MIT，见该目录 LICENSE），作者本地适配版。
 - 其余技能为作者原创。
+
+## 第二批收录（开源衍生）
+
+| 技能 | 解决什么问题 | 来源 |
+|---|---|---|
+| [find-skills](skills/find-skills/SKILL.md) | 发现技能但拒绝盲装：审查后手动安装 | Vercel（MIT）改造 |
+| [frontend-design](skills/frontend-design/SKILL.md) | 前端视觉设计指导 | Apache-2.0 收录 |
+| [every-frame-is-code](skills/every-frame-is-code/SKILL.md) | 代码逐帧渲染动效片 | kiselas（MIT）适配 |
 
 ## 许可
 
